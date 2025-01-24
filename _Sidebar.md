@@ -1,2 +1,3 @@
 # 개발일지
-[2025.01.23](https://github.com/JunYupK/CDC-PipeLine-With-Kafka/wiki/2025.01.22-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
+[2025.01.22](https://github.com/JunYupK/CDC-PipeLine-With-Kafka/wiki/2025.01.22-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
+[2025.01.23](https://github.com/JunYupK/CDC-PipeLine-With-Kafka/wiki/2024.01.23)
